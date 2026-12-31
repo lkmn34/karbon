@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>karbon</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px;background:#ffdc55;color:#14113d;font:500 18px/1.5 system-ui,sans-serif}
+form{width:min(420px,100%);display:grid;gap:16px}
+h1{font-size:clamp(52px,14vw,84px);line-height:1;letter-spacing:-.05em;font-weight:800;margin-bottom:12px}
+label{font-weight:650}
+input,button{font:inherit;width:100%;min-height:58px;border-radius:14px;border:2px solid #14113d;padding:0 18px}
+input{background:#fff;color:inherit}
+button{background:#14113d;color:#fff;font-weight:700;cursor:pointer}
+button:disabled{opacity:.7;cursor:default}
+:focus-visible{outline:3px solid #2b27a0;outline-offset:3px}
+#d{min-height:1.5em;font-weight:600}
+</style>
+</head>
+<body>
+<form id="f"><h1>karbon</h1><label for="s">Bu sayfa kapalı. Şifreyi yazın.</label><input id="s" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required><button id="g">Aç</button><p id="d" role="status"></p></form>
+<script src="/karbon/kilit.js"></script>
+</body>
+</html>
